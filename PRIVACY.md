@@ -1,82 +1,213 @@
 # WorkTabs 隐私政策 / Privacy Policy / プライバシーポリシー / Política de Privacidad
 
-**生效日期 / Effective Date**: 2026-10-04  
-**开发者 / Developer**: YUAN LIU  
-**联系邮箱 / Contact**: WorkTabs@outlook.com  
+**生效日期 / Effective Date / 発効日 / Fecha de entrada en vigor**: 2026-11-27
+**开发者 / Developer / 開発者 / Desarrollador**: YUAN LIU
+**联系邮箱 / Contact / 連絡先 / Contacto**: WorkTabs@outlook.com
 
 ---
 
 ## 1. 简体中文版 (Chinese)
 
-### 1.1 核心原则：不收集任何个人数据
-WorkTabs 是一款专为 macOS 设计的本地生产力工具。我们极度重视用户的隐私与数据安全：
-- **不收集个人信息**：应用不包含任何用户追踪、广告 SDK 或第三方分析框架。
-- **纯本地运行**：您的文档内容、窗口标题、编辑状态及偏好设置均仅保存在您的本地 Mac 电脑上，不会上传至任何远程服务器。
+### 1.1 核心原则：沙盒运行，隐私优先
+
+WorkTabs 是一款专为 macOS 设计、100% 运行于 App Sandbox（应用沙盒）中的本地生产力工具：
+
+- **绝不读取您的文档**：本应用绝不读取、记录或上传任何 Office 文档标题、文档正文、文件路径、剪贴板内容、击键记录或屏幕截图。
 - **无账号系统**：无需注册、登录即可使用，我们不存储任何用户账号或凭据。
+- **无广告与跨应用追踪**：应用不包含任何广告 SDK，不进行任何第三方跨应用追踪（No Tracking）。
 
-### 1.2 系统权限说明 (Accessibility)
-WorkTabs 需要使用 macOS 的“辅助功能权限”（Accessibility / AXUIElement），该权限仅用于：
-- 检测 Microsoft Office（Word, Excel, PowerPoint）窗口的位置与大小，以便将标签栏依附在文档窗口上方；
-- 协助在同一个 Office 应用的不同已打开窗口之间进行标签页快速切换。
-WorkTabs 绝不会通过此权限读取、记录或传输您的击键记录、屏幕截图或文档内容。
+### 1.2 匿名使用统计（TelemetryDeck）
 
-### 1.3 应用内购买与许可验证
-- 所有的内购交易（终身版、年度订阅版、差价升级）均通过 Apple 官方的 StoreKit 2 框架直接与 Apple App Store 服务器通信。
-- 开发者不经手、不收集、不存储任何用户的支付信息、信用卡号或账单地址。
+为持续改进产品体验，WorkTabs 集成了隐私优先的匿名分析服务 **TelemetryDeck**（隐私政策：<https://telemetrydeck.com/privacy/>）。当您在“偏好设置”中开启匿名使用统计后，应用会通过 TelemetryDeck 收集以下**不关联个人身份（Not Linked to Identity）、不用于跨应用追踪（No Tracking）**的匿名统计数据，与 App Store“App 隐私”问卷及 `PrivacyInfo.xcprivacy` 声明完全一致：
+
+- **产品交互（Product Interaction）**：标签切换、快速切换器、搜索、设置等基础功能的匿名使用信号，用于了解功能使用情况并改进体验；
+- **匿名设备标识符（Device ID）**：由 TelemetryDeck 生成的匿名哈希标识符（非 IDFA），仅用于去重计数与聚合分析；
+- **购买历史（Purchase History）**：内购 / 订阅漏斗与功能解锁状态的匿名事件，用于保障已购功能解锁并改进购买体验。
+
+所有遥测参数均经过白名单过滤与脱敏处理，绝不包含文件名、文档内容、文件路径或任何个人身份信息。您可随时在“偏好设置”中关闭匿名使用统计，关闭后立即停止一切数据上报。应用内的本地使用指标同样由该开关控制，且仅保存在您的 Mac 本地。
+
+### 1.3 系统权限说明（macOS 沙盒自动化 / Apple Events）
+
+WorkTabs 100% 运行在 macOS App Sandbox 中，**不再请求或使用辅助功能（Accessibility）权限**。应用仅通过 Apple 官方沙盒自动化接口（Apple Events / `com.apple.security.scripting-targets`）完成以下操作：
+
+- 获取 Microsoft Word、Excel、PowerPoint 已打开文档窗口的列表，以便将标签栏精准吸附于文档窗口上方；
+- 在您切换标签时，将对应文档窗口切换至前台焦点；
+- 查询文档的未保存修改状态，以在标签上展示未保存圆点提示。
+
+该自动化权限由 macOS 系统弹窗征得您的同意后授予。WorkTabs 全程不读取文档内容，亦不执行任何修改文档的外部脚本。
+
+### 1.4 应用内购买与订阅（StoreKit 2）
+
+所有内购交易均通过 Apple 官方 StoreKit 2 框架直接与 Apple App Store 服务器通信，开发者不经手、不收集、不存储任何支付信息、信用卡号或账单地址：
+
+- **WorkTabs 终身正式版（Lifetime Pass）**：非消耗型内购，一次性付费即可终身使用并享受后续版本更新；
+- **WorkTabs 年度订阅版（Annual Subscription）**：自动续期订阅，含 **3 天官方免费试用**，可随时在“系统设置 / App Store 账户”中管理或取消；
+- **终身版差价升级（Lifetime Upgrade）**：年度订阅用户可按特惠差价升级至终身正式版。
+
+WorkTabs 遵循 Apple 标准最终用户许可协议（EULA）：<https://www.apple.com/legal/internet-services/itunes/dev/stdeula/>
+
+### 1.5 隐私清单（PrivacyInfo.xcprivacy）
+
+本应用安装包内嵌 Apple 标准 `PrivacyInfo.xcprivacy` 隐私清单，声明 `NSPrivacyTracking = false`（零跨应用追踪），并如实列出所使用的受限系统 API 及对应合规理由代码。
+
+### 1.6 联系我们
+
+如果您对本隐私政策或数据处理有任何疑问、意见或反馈，欢迎通过官方支持邮箱与我们联系：
+
+**WorkTabs@outlook.com**
 
 ---
 
 ## 2. English Version
 
-### 2.1 Core Principle: Zero Data Collection
-WorkTabs is a local macOS productivity utility designed with privacy as a fundamental priority:
-- **No Personal Data Collected**: The app contains zero analytics, trackers, advertising SDKs, or telemetry tools.
-- **100% Local Execution**: Document titles, window positions, and preference settings remain strictly on your Mac. Nothing is ever transmitted to external servers.
-- **No Account Required**: WorkTabs requires no registration or login. We do not store any user accounts or credentials.
+### 2.1 Core Principles: Sandboxed & Privacy-First
 
-### 2.2 Accessibility Permissions
-WorkTabs requests macOS Accessibility API access strictly to:
-- Detect the geometry and positions of Microsoft Office windows (Word, Excel, PowerPoint) to attach the tab bar overlay;
-- Facilitate seamless one-click tab switching between open document windows.
-WorkTabs never records, inspects, or transmits keystrokes, screen captures, or document contents.
+WorkTabs is a local productivity utility for macOS that runs 100% inside the macOS App Sandbox:
 
-### 2.3 In-App Purchases
-All purchases (Lifetime Pass, Annual Subscription, Upgrades) are processed directly by Apple via StoreKit 2. We do not process, collect, or store any payment or billing information.
+- **Never reads your documents**: The app never reads, records, or uploads any Office document titles, document content, file paths, clipboard contents, keystrokes, or screenshots.
+- **No account system**: No registration or login is required. We store no user accounts or credentials.
+- **No ads or cross-app tracking**: The app contains no advertising SDKs and performs no third-party cross-app tracking (No Tracking).
+
+### 2.2 Anonymous Usage Analytics (TelemetryDeck)
+
+To continuously improve the product, WorkTabs integrates the privacy-first analytics service **TelemetryDeck** (privacy policy: <https://telemetrydeck.com/privacy/>). When you enable anonymous usage statistics in Preferences, the app collects the following anonymous statistics via TelemetryDeck — all **Not Linked to Identity** and **not used for cross-app tracking**, consistent with our App Store privacy questionnaire and `PrivacyInfo.xcprivacy` manifest:
+
+- **Product Interaction**: anonymous usage signals for basic features such as tab switching, Quick Switcher, search, and settings, used to understand feature usage and improve the experience;
+- **Device ID**: an anonymous hashed identifier generated by TelemetryDeck (not the IDFA), used solely for de-duplicated counting and aggregate analysis;
+- **Purchase History**: anonymous events about the in-app purchase / subscription funnel and feature-unlock state, used to ensure purchased features are unlocked and to improve the purchase experience.
+
+All telemetry parameters pass through a whitelist filter and sanitization pipeline — they never include file names, document content, file paths, or any personally identifiable information. You can turn off anonymous usage statistics at any time in Preferences; all reporting stops immediately. The app's local usage metrics are governed by the same toggle and remain stored only on your Mac.
+
+### 2.3 System Permissions (macOS Sandbox Automation / Apple Events)
+
+WorkTabs runs 100% inside the macOS App Sandbox and **does not request or use the Accessibility permission**. It relies solely on Apple's official sandboxed automation interfaces (Apple Events via `com.apple.security.scripting-targets`) to:
+
+- Retrieve the list of open document windows in Microsoft Word, Excel, and PowerPoint, so the tab bar can attach precisely above document windows;
+- Bring the corresponding document window into focus when you switch tabs;
+- Query each document's unsaved-changes state to display the unsaved-dot indicator on tabs.
+
+macOS asks for your consent via a system prompt before this automation permission is granted. WorkTabs never reads document content and never executes external scripts that modify your documents.
+
+### 2.4 In-App Purchases & Subscriptions (StoreKit 2)
+
+All purchases are processed directly by the Apple App Store through Apple's official StoreKit 2 framework. We never handle, collect, or store any payment information, credit card numbers, or billing addresses:
+
+- **WorkTabs Lifetime Pass**: a one-time non-consumable purchase granting lifetime use and future updates;
+- **WorkTabs Annual Subscription**: an auto-renewable subscription including a **3-day official free trial**, manageable and cancellable anytime in System Settings / your App Store account;
+- **Lifetime Upgrade**: active annual subscribers can upgrade to the Lifetime Pass at a discounted difference price.
+
+WorkTabs is governed by Apple's standard End User License Agreement (EULA): <https://www.apple.com/legal/internet-services/itunes/dev/stdeula/>
+
+### 2.5 Privacy Manifest (PrivacyInfo.xcprivacy)
+
+The app bundle embeds a standard Apple `PrivacyInfo.xcprivacy` manifest declaring `NSPrivacyTracking = false` (no cross-app tracking) and accurately listing the restricted system APIs used together with their required-reason codes.
+
+### 2.6 Contact Us
+
+If you have any questions, comments, or feedback about this privacy policy or data handling, please reach us at:
+
+**WorkTabs@outlook.com**
 
 ---
 
 ## 3. 日本語版 (Japanese)
 
-### 3.1 基本方針：個人データの完全非収集
-WorkTabs は macOS 向けのローカル生産性向上ツールです。ユーザーのプライバシーとデータセキュリティを最優先に設計されています。
-- **個人情報を収集しません**：アプリ内にはトラッキング、広告 SDK、サードパーティの解析ツールは一切含まれていません。
-- **完全ローカル動作**：ドキュメントのタイトル、ウィンドウ位置、設定などの情報はすべてユーザーの Mac 内にのみ保持され、外部サーバーへ送信されることはありません。
-- **アカウント不要**：登録やログインなしで利用でき、ユーザーアカウントやパスワードなどの認証情報を保存することはありません。
+### 3.1 基本方針：サンドボックス実行とプライバシー第一
 
-### 3.2 アクセシビリティ権限（Accessibility）について
-WorkTabs は macOS の「アクセシビリティ権限」を使用しますが、用途は以下に限定されています：
-- Microsoft Office（Word, Excel, PowerPoint）のウィンドウ位置やサイズを検出し、ドキュメント上部にタブバーを吸着配置するため。
-- 同一 Office アプリ内の複数ウィンドウ間でスムーズなタブ切り替えを行うため。
-キー入力の記録、スクリーンショットの取得、ドキュメント内容の読み取りや送信を行うことは一切ありません。
+WorkTabs は macOS 向けのローカル生産性向上ツールで、macOS App Sandbox 内で 100% 動作します：
 
-### 3.3 アプリ内課金について
-ライセンス購入（永久ライセンス、年間サブスクリプション、差額アップグレード）はすべて Apple 公式の StoreKit 2 経由で処理されます。開発者がクレジットカード情報や請求先情報を取得・保持することはありません。
+- **ドキュメントを一切読み取りません**：Office 文書のタイトル、本文、ファイルパス、クリップボードの内容、キー入力、スクリーンショットを読み取り・記録・アップロードすることはありません。
+- **アカウント不要**：登録やログインなしで利用でき、ユーザーアカウントや認証情報を保存することはありません。
+- **広告・クロスアプリトラッキングなし**：広告 SDK を一切含まず、サードパーティによるクロスアプリトラッキング（No Tracking）も行いません。
+
+### 3.2 匿名の利用統計（TelemetryDeck）
+
+製品改善のため、WorkTabs はプライバシー優先の分析サービス **TelemetryDeck**（プライバシーポリシー：<https://telemetrydeck.com/privacy/>）を採用しています。「環境設定」で匿名利用統計を有効にすると、以下の**個人に紐付かず（Not Linked to Identity）、クロスアプリトラッキングにも使用されない（No Tracking）**匿名統計データのみが収集されます。これは App Store の「App プライバシー」回答および `PrivacyInfo.xcprivacy` の宣言と一致しています：
+
+- **プロダクトの操作（Product Interaction）**：タブ切り替え、クイックスイッチャー、検索、設定など基本機能の匿名利用シグナル。機能の利用状況把握と体験改善に使用；
+- **匿名デバイス識別子（Device ID）**：TelemetryDeck が生成する匿名ハッシュ識別子（IDFA ではありません）。重複排除カウントと集計分析のみに使用；
+- **購入履歴（Purchase History）**：アプリ内課金・サブスクリプションのファネルと機能アンロック状態に関する匿名イベント。購入済み機能のアンロック保証と購入体験の改善に使用。
+
+送信されるすべてのパラメータはホワイトリストでフィルタリング・匿名化されており、ファイル名、文書内容、ファイルパス、個人を特定できる情報を一切含みません。匿名利用統計は「環境設定」からいつでもオフにでき、オフ後はすべての送信が即座に停止します。アプリ内のローカル使用指標も同じスイッチで制御され、お使いの Mac 内にのみ保存されます。
+
+### 3.3 システム権限（macOS サンドボックス自動化 / Apple Events）
+
+WorkTabs は macOS App Sandbox 内で 100% 動作し、**アクセシビリティ権限を要求・使用しません**。Apple 公式のサンドボックス対応自動化インターフェース（`com.apple.security.scripting-targets` による Apple Events）のみを使用して、以下を行います：
+
+- Microsoft Word、Excel、PowerPoint で開いている文書ウィンドウの一覧を取得し、文書ウィンドウの上にタブバーを正確に吸着表示；
+- タブを切り替えた際に、対応する文書ウィンドウをフォーカスします；
+- 各文書の未保存状態を取得し、タブに未保存ドットを表示します。
+
+この自動化権限は macOS のシステムダイアログでユーザーの同意を得て付与されます。WorkTabs が文書の内容を読み取ったり、文書を変更する外部スクリプトを実行したりすることはありません。
+
+### 3.4 アプリ内課金とサブスクリプション（StoreKit 2）
+
+すべての購入は Apple 公式の StoreKit 2 フレームワークを通じて Apple App Store と直接処理されます。開発者がクレジットカード番号や請求先情報を取得・保持することはありません：
+
+- **WorkTabs 永久ライセンス（Lifetime Pass）**：買い切り型の非消耗型課金。一度の購入で生涯利用と今後のアップデートが可能；
+- **WorkTabs 年間サブスクリプション（Annual Subscription）**：**3 日間の公式無料トライアル**付き自動更新サブスクリプション。システム設定 / App Store アカウントからいつでも管理・解約可能；
+- **永久ライセンス差額アップグレード（Lifetime Upgrade）**：年間サブスクリプション利用者は特別差額で永久ライセンスへアップグレード可能。
+
+WorkTabs は Apple 標準エンドユーザーライセンス契約（EULA）に従います：<https://www.apple.com/legal/internet-services/itunes/dev/stdeula/>
+
+### 3.5 プライバシーマニフェスト（PrivacyInfo.xcprivacy）
+
+アプリバンドルには Apple 標準の `PrivacyInfo.xcprivacy` マニフェストが内蔵され、`NSPrivacyTracking = false`（クロスアプリトラッキングなし）を宣言し、使用する制限付きシステム API とその理由コードを正確に記載しています。
+
+### 3.6 お問い合わせ
+
+本プライバシーポリシーまたはデータの取り扱いに関するご質問・ご意見は、下記サポートメールまでお気軽にご連絡ください：
+
+**WorkTabs@outlook.com**
 
 ---
 
 ## 4. Versión en Español (Spanish)
 
-### 4.1 Principio Fundamental: Cero Recopilación de Datos
-WorkTabs es una herramienta de productividad local diseñada para macOS, priorizando la privacidad:
-- **No recopilamos información personal**: La aplicación no contiene herramientas de análisis, rastreo, SDK de publicidad ni telemetría.
-- **Ejecución 100% local**: Los títulos de los documentos, posiciones de ventanas y preferencias permanecen exclusivamente en su Mac y nunca se envían a servidores externos.
-- **Sin necesidad de cuenta**: No requiere registro ni inicio de sesión; no almacenamos cuentas de usuario ni credenciales.
+### 4.1 Principios fundamentales: sandbox y privacidad ante todo
 
-### 4.2 Permisos de Accesibilidad (Accessibility)
-WorkTabs solicita acceso a la API de Accesibilidad de macOS estrictamente para:
-- Detectar la geometría y posición de las ventanas de Microsoft Office (Word, Excel, PowerPoint) para acoplar la barra de pestañas;
-- Facilitar el cambio ágil de pestañas entre ventanas abiertas de la misma aplicación de Office.
-WorkTabs nunca registra, inspecciona ni transmite pulsaciones de teclas, capturas de pantalla ni contenido de documentos.
+WorkTabs es una utilidad local de productividad para macOS que funciona 100% dentro del App Sandbox de macOS:
 
-### 4.3 Compras dentro de la Aplicación
-Todas las compras (Pase Vitalicio, Suscripción Anual, Mejoras) se gestionan directamente a través de StoreKit 2 de Apple. No procesamos ni almacenamos ningún dato de pago o facturación.
+- **Nunca lee sus documentos**: la app jamás lee, registra ni sube títulos de documentos de Office, contenido de documentos, rutas de archivos, contenido del portapapeles, pulsaciones de teclas ni capturas de pantalla.
+- **Sin sistema de cuentas**: no requiere registro ni inicio de sesión; no almacenamos cuentas de usuario ni credenciales.
+- **Sin anuncios ni rastreo entre apps**: la app no contiene SDK de publicidad ni realiza rastreo entre aplicaciones de terceros (No Tracking).
+
+### 4.2 Estadísticas de uso anónimas (TelemetryDeck)
+
+Para mejorar continuamente el producto, WorkTabs integra el servicio de análisis centrado en la privacidad **TelemetryDeck** (política de privacidad: <https://telemetrydeck.com/privacy/>). Cuando usted activa las estadísticas de uso anónimas en Preferencias, la app recopila las siguientes estadísticas anónimas a través de TelemetryDeck — todas **no vinculadas a su identidad (Not Linked to Identity)** y **no utilizadas para rastreo entre apps (No Tracking)**, en consonancia con nuestro cuestionario de "Privacidad de la app" en App Store Connect y con `PrivacyInfo.xcprivacy`:
+
+- **Interacción con el producto (Product Interaction)**: señales anónimas de uso de funciones básicas como cambio de pestañas, el selector rápido, la búsqueda y los ajustes, para entender el uso de las funciones y mejorar la experiencia;
+- **Identificador de dispositivo (Device ID)**: un identificador hash anónimo generado por TelemetryDeck (no es el IDFA), usado únicamente para deduplicar recuentos y análisis agregados;
+- **Historial de compras (Purchase History)**: eventos anónimos sobre el embudo de compras/suscripciones y el estado de desbloqueo de funciones, para garantizar el desbloqueo de lo adquirido y mejorar la experiencia de compra.
+
+Todos los parámetros de telemetría pasan por un filtro de lista blanca y un proceso de anonimización: jamás incluyen nombres de archivo, contenido de documentos, rutas de archivos ni información personal identificable. Puede desactivar las estadísticas de uso anónimas en Preferencias en cualquier momento; el envío se detiene de inmediato. Las métricas locales de uso de la app se rigen por el mismo interruptor y permanecen almacenadas únicamente en su Mac.
+
+### 4.3 Permisos del sistema (Automatización del sandbox de macOS / Apple Events)
+
+WorkTabs funciona 100% dentro del App Sandbox de macOS y **ya no solicita ni utiliza el permiso de Accesibilidad (Accessibility)**. Utiliza exclusivamente las interfaces oficiales de automatización en sandbox de Apple (Apple Events mediante `com.apple.security.scripting-targets`) para:
+
+- Obtener la lista de ventanas de documentos abiertos en Microsoft Word, Excel y PowerPoint, de modo que la barra de pestañas se acople con precisión sobre ellas;
+- Llevar al frente la ventana del documento correspondiente al cambiar de pestaña;
+- Consultar el estado de cambios sin guardar de cada documento para mostrar el indicador de punto en las pestañas.
+
+macOS solicita su consentimiento mediante un cuadro de diálogo del sistema antes de conceder este permiso de automatización. WorkTabs nunca lee el contenido de los documentos ni ejecuta scripts externos que los modifiquen.
+
+### 4.4 Compras dentro de la app y suscripciones (StoreKit 2)
+
+Todas las compras se procesan directamente con la App Store a través del framework oficial StoreKit 2 de Apple. Nunca manejamos, recopilamos ni almacenamos información de pago, números de tarjeta de crédito ni direcciones de facturación:
+
+- **Pase Vitalicio de WorkTabs (Lifetime Pass)**: compra única no consumible con uso y actualizaciones de por vida;
+- **Suscripción Anual de WorkTabs (Annual Subscription)**: suscripción de renovación automática con **prueba gratuita oficial de 3 días**, gestionable y cancelable en cualquier momento desde Ajustes del Sistema / su cuenta de App Store;
+- **Mejora al Pase Vitalicio (Lifetime Upgrade)**: los suscriptores anuales activos pueden actualizar al Pase Vitalicio pagando solo la diferencia.
+
+WorkTabs se rige por el Contrato de Licencia de Usuario Final (EULA) estándar de Apple: <https://www.apple.com/legal/internet-services/itunes/dev/stdeula/>
+
+### 4.5 Manifiesto de privacidad (PrivacyInfo.xcprivacy)
+
+El paquete de la app incluye un manifiesto `PrivacyInfo.xcprivacy` estándar de Apple que declara `NSPrivacyTracking = false` (sin rastreo entre apps) y enumera con exactitud las API restringidas del sistema utilizadas junto con sus códigos de motivo requeridos.
+
+### 4.6 Contacto
+
+Si tiene preguntas, comentarios o sugerencias sobre esta política de privacidad o el tratamiento de datos, escríbanos a:
+
+**WorkTabs@outlook.com**
