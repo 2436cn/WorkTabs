@@ -1,16 +1,22 @@
 # WorkTabs
 
-WorkTabs 是一款专门用于Office for macOS 的窗口/标签管理工具。
+WorkTabs is a native macOS floating tab bar for organizing open documents, spreadsheets, and presentations in one unified window strip.
 
-## 技术支持
+WorkTabs 是一款原生 macOS 浮动标签栏工具，将您打开的文档、表格与演示文稿窗口统一归拢管理。
 
-- 邮箱：WorkTabs@outlook.com
-- 反馈请在 Issues 中提交，或直接发邮件。
+## Privacy Policy / 隐私政策
 
-## 常见问题
+- [PRIVACY.md](PRIVACY.md)
 
-**Q: 应用需要什么系统版本？**
-A: macOS 13.0 及以上。（按实际情况改）
+## Support / 技术支持
 
-**Q: 如何恢复购买？**
-A: 应用内菜单 → 恢复购买。
+- Email / 邮箱：WorkTabs@outlook.com
+- Submit feedback via GitHub Issues or email.
+
+## FAQ / 常见问题
+
+**Q: System requirements / 系统要求？**
+A: macOS 13.0 or later / macOS 13.0 及以上。
+
+**Q: How to restore purchases / 如何恢复购买？**
+A: In the app menu bar icon → Preferences → Pro → Restore Purchases / 应用内菜单栏图标 → 偏好设置 → 专业版 → 恢复购买。

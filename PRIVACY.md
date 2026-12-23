@@ -1,6 +1,6 @@
 # WorkTabs 隐私政策 / Privacy Policy / プライバシーポリシー / Política de Privacidad
 
-**生效日期 / Effective Date / 発効日 / Fecha de entrada en vigor**: 2026-11-27
+**生效日期 / Effective Date / 発効日 / Fecha de entrada en vigor**: 2026-12-24
 **开发者 / Developer / 開発者 / Desarrollador**: YUAN LIU
 **联系邮箱 / Contact / 連絡先 / Contacto**: WorkTabs@outlook.com
 
@@ -12,7 +12,7 @@
 
 WorkTabs 是一款专为 macOS 设计、100% 运行于 App Sandbox（应用沙盒）中的本地生产力工具：
 
-- **绝不读取您的文档**：本应用绝不读取、记录或上传任何 Office 文档标题、文档正文、文件路径、剪贴板内容、击键记录或屏幕截图。
+- **绝不读取您的文档**：本应用绝不读取、记录或上传任何文档、表格或演示文稿的标题、正文内容、文件路径、剪贴板内容、击键记录或屏幕截图。
 - **无账号系统**：无需注册、登录即可使用，我们不存储任何用户账号或凭据。
 - **无广告与跨应用追踪**：应用不包含任何广告 SDK，不进行任何第三方跨应用追踪（No Tracking）。
 
@@ -30,7 +30,7 @@ WorkTabs 是一款专为 macOS 设计、100% 运行于 App Sandbox（应用沙�
 
 WorkTabs 100% 运行在 macOS App Sandbox 中，**不再请求或使用辅助功能（Accessibility）权限**。应用仅通过 Apple 官方沙盒自动化接口（Apple Events / `com.apple.security.scripting-targets`）完成以下操作：
 
-- 获取 Microsoft Word、Excel、PowerPoint 已打开文档窗口的列表，以便将标签栏精准吸附于文档窗口上方；
+- 获取文档、表格与演示文稿应用已打开文档窗口的列表，以便将标签栏精准吸附于文档窗口上方；
 - 在您切换标签时，将对应文档窗口切换至前台焦点；
 - 查询文档的未保存修改状态，以在标签上展示未保存圆点提示。
 
@@ -64,7 +64,7 @@ WorkTabs 遵循 Apple 标准最终用户许可协议（EULA）：<https://www.ap
 
 WorkTabs is a local productivity utility for macOS that runs 100% inside the macOS App Sandbox:
 
-- **Never reads your documents**: The app never reads, records, or uploads any Office document titles, document content, file paths, clipboard contents, keystrokes, or screenshots.
+- **Never reads your documents**: The app never reads, records, or uploads any titles, content, file paths, clipboard contents, keystrokes, or screenshots from your document, spreadsheet, or presentation files.
 - **No account system**: No registration or login is required. We store no user accounts or credentials.
 - **No ads or cross-app tracking**: The app contains no advertising SDKs and performs no third-party cross-app tracking (No Tracking).
 
@@ -82,7 +82,7 @@ All telemetry parameters pass through a whitelist filter and sanitization pipeli
 
 WorkTabs runs 100% inside the macOS App Sandbox and **does not request or use the Accessibility permission**. It relies solely on Apple's official sandboxed automation interfaces (Apple Events via `com.apple.security.scripting-targets`) to:
 
-- Retrieve the list of open document windows in Microsoft Word, Excel, and PowerPoint, so the tab bar can attach precisely above document windows;
+- Retrieve the list of open windows in document, spreadsheet, and presentation apps, so the tab bar can attach precisely above document windows;
 - Bring the corresponding document window into focus when you switch tabs;
 - Query each document's unsaved-changes state to display the unsaved-dot indicator on tabs.
 
@@ -116,7 +116,7 @@ If you have any questions, comments, or feedback about this privacy policy or da
 
 WorkTabs は macOS 向けのローカル生産性向上ツールで、macOS App Sandbox 内で 100% 動作します：
 
-- **ドキュメントを一切読み取りません**：Office 文書のタイトル、本文、ファイルパス、クリップボードの内容、キー入力、スクリーンショットを読み取り・記録・アップロードすることはありません。
+- **ドキュメントを一切読み取りません**：文書、スプレッドシート、プレゼンテーションのタイトル、本文、ファイルパス、クリップボードの内容、キー入力、スクリーンショットを読み取り・記録・アップロードすることはありません。
 - **アカウント不要**：登録やログインなしで利用でき、ユーザーアカウントや認証情報を保存することはありません。
 - **広告・クロスアプリトラッキングなし**：広告 SDK を一切含まず、サードパーティによるクロスアプリトラッキング（No Tracking）も行いません。
 
@@ -134,7 +134,7 @@ WorkTabs は macOS 向けのローカル生産性向上ツールで、macOS App 
 
 WorkTabs は macOS App Sandbox 内で 100% 動作し、**アクセシビリティ権限を要求・使用しません**。Apple 公式のサンドボックス対応自動化インターフェース（`com.apple.security.scripting-targets` による Apple Events）のみを使用して、以下を行います：
 
-- Microsoft Word、Excel、PowerPoint で開いている文書ウィンドウの一覧を取得し、文書ウィンドウの上にタブバーを正確に吸着表示；
+- 文書、スプレッドシート、プレゼンテーションアプリで開いている文書ウィンドウの一覧を取得し、文書ウィンドウの上にタブバーを正確に吸着表示；
 - タブを切り替えた際に、対応する文書ウィンドウをフォーカスします；
 - 各文書の未保存状態を取得し、タブに未保存ドットを表示します。
 
@@ -168,7 +168,7 @@ WorkTabs は Apple 標準エンドユーザーライセンス契約（EULA）に
 
 WorkTabs es una utilidad local de productividad para macOS que funciona 100% dentro del App Sandbox de macOS:
 
-- **Nunca lee sus documentos**: la app jamás lee, registra ni sube títulos de documentos de Office, contenido de documentos, rutas de archivos, contenido del portapapeles, pulsaciones de teclas ni capturas de pantalla.
+- **Nunca lee sus documentos**: la app jamás lee, registra ni sube títulos, contenido, rutas de archivos, contenido del portapapeles, pulsaciones de teclas ni capturas de pantalla de sus documentos, hojas de cálculo o presentaciones.
 - **Sin sistema de cuentas**: no requiere registro ni inicio de sesión; no almacenamos cuentas de usuario ni credenciales.
 - **Sin anuncios ni rastreo entre apps**: la app no contiene SDK de publicidad ni realiza rastreo entre aplicaciones de terceros (No Tracking).
 
@@ -186,7 +186,7 @@ Todos los parámetros de telemetría pasan por un filtro de lista blanca y un pr
 
 WorkTabs funciona 100% dentro del App Sandbox de macOS y **ya no solicita ni utiliza el permiso de Accesibilidad (Accessibility)**. Utiliza exclusivamente las interfaces oficiales de automatización en sandbox de Apple (Apple Events mediante `com.apple.security.scripting-targets`) para:
 
-- Obtener la lista de ventanas de documentos abiertos en Microsoft Word, Excel y PowerPoint, de modo que la barra de pestañas se acople con precisión sobre ellas;
+- Obtener la lista de ventanas abiertas en aplicaciones de documentos, hojas de cálculo y presentaciones, de modo que la barra de pestañas se acople con precisión sobre ellas;
 - Llevar al frente la ventana del documento correspondiente al cambiar de pestaña;
 - Consultar el estado de cambios sin guardar de cada documento para mostrar el indicador de punto en las pestañas.
 
